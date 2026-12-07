@@ -4,6 +4,8 @@ ScoreSync was the original name of [Gradefold](https://github.com/Yatharth-Patel
 
 **[Go to Gradefold for the current project →](https://github.com/Yatharth-Patel2005/Gradefold)**
 
+[![Gradefold interface for the renamed ScoreSync project](https://github.com/user-attachments/assets/c4bb224c-c1fb-430a-8a2c-075b47127a40)](https://gradefold-gtu.vercel.app/)
+
 ## What this version does
 
 The GTU-style demo uses synthetic training data. Adjust academic marks, study habits and profile details to explore an estimated final percentage and a predicted outcome of **Pass** or **At Risk**. The example values are editable, and reset restores them. Inputs stay in the browser.
