@@ -1,5 +1,7 @@
 # ScoreSync
 
+**Following an older tutorial?** The [original notebook](ScoreSync_GTU.ipynb) retains its ScoreSync filename. See [the current README](https://github.com/Yatharth-Patel2005/Gradefold#readme) for the latest model notes.
+
 ScoreSync was the original name of [Gradefold](https://github.com/Yatharth-Patel2005/Gradefold). This repository preserves the earlier project history. The interface here already carries the Gradefold name, and some model files still use ScoreSync.
 
 **[Go to Gradefold for the current project →](https://github.com/Yatharth-Patel2005/Gradefold)**
