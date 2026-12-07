@@ -1,6 +1,12 @@
-# Gradefold
+# ScoreSync
 
-Gradefold is a semester forecast tool for GTU engineering students. Adjust academic marks, study habits and profile details to explore an estimated final percentage and a predicted outcome of **Pass** or **At Risk**. The example values are editable, and reset restores them. Inputs stay in the browser.
+ScoreSync was the original name of [Gradefold](https://github.com/Yatharth-Patel2005/Gradefold). This repository preserves the earlier project history. The interface here already carries the Gradefold name, and some model files still use ScoreSync.
+
+**[Go to Gradefold for the current project →](https://github.com/Yatharth-Patel2005/Gradefold)**
+
+## What this version does
+
+The GTU-style demo uses synthetic training data. Adjust academic marks, study habits and profile details to explore an estimated final percentage and a predicted outcome of **Pass** or **At Risk**. The example values are editable, and reset restores them. Inputs stay in the browser.
 
 ## Run the website
 
