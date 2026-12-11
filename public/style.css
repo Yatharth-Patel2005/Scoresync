@@ -702,3 +702,6 @@ dialog::backdrop {
   border-radius: 6px;
 }
 .grade-counts small { color: var(--muted); }
+
+.skip-content { position: absolute; left: -10000px; }
+.skip-content:focus { position: fixed; left: 1rem; top: 1rem; padding: .65rem 1rem; z-index: 1000; background: white; color: #111; }
